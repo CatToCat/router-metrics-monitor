@@ -340231,3 +340231,39 @@ echo "$CONN $RX1 $TX1 $RX2 $TX2"
 2026-12-06 01:56:10 collected conn=1620 down=11434476B/s up=7373433B/s -> public/data/202612.json (7301 pts)
 2026-12-06 01:57:55 ERROR: SSH collection failed: spawnSync C:\ProgramData\chocolatey\bin\plink.exe ETIMEDOUT
 2026-12-06 02:00:20 ERROR: SSH collection failed: spawnSync C:\ProgramData\chocolatey\bin\plink.exe ETIMEDOUT
+2026-12-06 02:01:30 collected conn=2700 down=11131284B/s up=7093837B/s -> public/data/202612.json (7302 pts)
+2026-12-06 02:02:57 ERROR: SSH collection failed: spawnSync C:\ProgramData\chocolatey\bin\plink.exe ETIMEDOUT
+2026-12-06 02:05:10 ERROR: SSH collection failed: spawnSync C:\ProgramData\chocolatey\bin\plink.exe ETIMEDOUT
+2026-12-06 02:07:04 ERROR: SSH collection failed: spawnSync C:\ProgramData\chocolatey\bin\plink.exe ETIMEDOUT
+2026-12-06 02:09:36 ERROR: SSH collection failed: spawnSync C:\ProgramData\chocolatey\bin\plink.exe ETIMEDOUT
+2026-12-06 02:11:49 collected conn=3198 down=10375021B/s up=7816080B/s -> public/data/202612.json (7303 pts)
+2026-12-06 02:14:22 collected conn=3618 down=9075437B/s up=7644314B/s -> public/data/202612.json (7304 pts)
+2026-12-06 02:16:10 ERROR: SSH collection failed: spawnSync C:\ProgramData\chocolatey\bin\plink.exe ETIMEDOUT
+2026-12-06 02:17:55 collected conn=3989 down=9589193B/s up=7673717B/s -> public/data/202612.json (7305 pts)
+2026-12-06 02:20:34 collected conn=5545 down=11850368B/s up=8877191B/s -> public/data/202612.json (7306 pts)
+2026-12-06 02:22:23 collected conn=3347 down=10327730B/s up=7870939B/s -> public/data/202612.json (7307 pts)
+2026-12-06 02:24:06 ERROR: SSH collection failed: spawnSync C:\ProgramData\chocolatey\bin\plink.exe ETIMEDOUT
+2026-12-06 02:26:08 collected conn=1900 down=9494202B/s up=8226220B/s -> public/data/202612.json (7308 pts)
+2026-12-06 02:28:42 ERROR: SSH collection failed: spawnSync C:\ProgramData\chocolatey\bin\plink.exe ETIMEDOUT
+2026-12-06 02:31:20 ERROR: SSH collection failed: spawnSync C:\ProgramData\chocolatey\bin\plink.exe ETIMEDOUT
+2026-12-06 02:33:43 ERROR: SSH collection failed: spawnSync C:\ProgramData\chocolatey\bin\plink.exe ETIMEDOUT
+2026-12-06 02:36:11 ERROR: SSH collection failed: spawnSync C:\ProgramData\chocolatey\bin\plink.exe ETIMEDOUT
+2026-12-06 02:37:40 collected conn=9931 down=13181318B/s up=8480245B/s -> public/data/202612.json (7309 pts)
+2026-12-06 02:39:42 ERROR: SSH collection failed: spawnSync C:\ProgramData\chocolatey\bin\plink.exe ETIMEDOUT
+2026-12-06 02:42:04 collected conn=14536 down=22668024B/s up=8626421B/s -> public/data/202612.json (7310 pts)
+2026-12-06 02:44:17 collected conn=16601 down=10271776B/s up=9985303B/s -> public/data/202612.json (7311 pts)
+2026-12-06 02:46:16 ERROR: SSH collection failed: spawnSync C:\ProgramData\chocolatey\bin\plink.exe ETIMEDOUT
+2026-12-06 02:46:58 collected conn=18957 down=16919488B/s up=8705230B/s -> public/data/202612.json (7312 pts)
+2026-12-06 02:47:41 collected conn=18708 down=14137560B/s up=10184309B/s -> public/data/202612.json (7313 pts)
+2026-12-06 02:48:41 collected conn=19183 down=7890530B/s up=10031281B/s -> public/data/202612.json (7314 pts)
+2026-12-06 02:49:41 collected conn=18496 down=24266754B/s up=9432150B/s -> public/data/202612.json (7315 pts)
+2026-12-06 02:50:41 collected conn=19084 down=19707415B/s up=9580002B/s -> public/data/202612.json (7316 pts)
+2026-12-06 02:51:41 collected conn=17980 down=1931960B/s up=9072039B/s -> public/data/202612.json (7317 pts)
+2026-12-06 02:52:41 collected conn=17100 down=18661774B/s up=10185337B/s -> public/data/202612.json (7318 pts)
+2026-12-06 02:53:41 collected conn=17108 down=3697265B/s up=10951053B/s -> public/data/202612.json (7319 pts)
+2026-12-06 02:54:41 collected conn=16794 down=1550893B/s up=11012107B/s -> public/data/202612.json (7320 pts)
+2026-12-06 02:55:41 collected conn=15972 down=3305236B/s up=10851687B/s -> public/data/202612.json (7321 pts)
+2026-12-06 02:56:41 collected conn=16514 down=4112296B/s up=10632285B/s -> public/data/202612.json (7322 pts)
+2026-12-06 02:57:41 collected conn=16483 down=14262429B/s up=10751055B/s -> public/data/202612.json (7323 pts)
+2026-12-06 02:58:41 collected conn=16367 down=93071858B/s up=9291647B/s -> public/data/202612.json (7324 pts)
+2026-12-06 02:59:41 collected conn=16861 down=20410613B/s up=9984440B/s -> public/data/202612.json (7325 pts)
