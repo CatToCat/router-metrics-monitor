@@ -369581,3 +369581,7 @@ echo "$CONN $RX1 $TX1 $RX2 $TX2"
 2026-12-26 15:57:40 collected conn=2469 down=602689B/s up=7071250B/s -> public/data/202612.json (9000 pts)
 2026-12-26 15:58:40 collected conn=2930 down=458654B/s up=7776330B/s -> public/data/202612.json (9000 pts)
 2026-12-26 15:59:40 collected conn=2264 down=437109B/s up=7300394B/s -> public/data/202612.json (9000 pts)
+2026-12-26 16:00:41 collected conn=1889 down=577074B/s up=8782111B/s -> public/data/202612.json (9000 pts)
+2026-12-26 16:01:43 collected conn=2643 down=1161815B/s up=7699325B/s -> public/data/202612.json (9000 pts)
+2026-12-26 16:02:40 collected conn=2803 down=1067905B/s up=8549908B/s -> public/data/202612.json (9000 pts)
+2026-12-26 16:03:40 collected conn=2719 down=1087760B/s up=7050621B/s -> public/data/202612.json (9000 pts)
